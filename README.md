@@ -1,5 +1,5 @@
 # Sales and Operations Dashboard
 
-![1](p1.png)
+![1](1.webp)
 
-![2](p2.png)
+![2](2.png)
