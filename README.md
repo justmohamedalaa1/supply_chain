@@ -1,4 +1,5 @@
-# supply_chain
+# Sales and Operations Dashboard
 
-![1](1.png)
-![2](2.png)
+![1](p1.png)
+
+![2](p2.png)
